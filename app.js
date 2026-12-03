@@ -44,6 +44,7 @@ function sortear() {
 
     embaralha(amigos);
     let sorteio = document.getElementById('lista-sorteio');
+    sorteio.innerHTML = ''; // Limpa o sorteio anterior
 
     for (let i = 0; i < amigos.length; i++) {
         if (i == amigos.length - 1) {
