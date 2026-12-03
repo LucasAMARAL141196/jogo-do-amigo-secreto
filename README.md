@@ -84,7 +84,7 @@ Depois, abra o arquivo `index.html` no navegador (clique duas vezes nele ou use 
 
 ## 🔮 Próximos passos
 
-- [ ] Corrigir o botão **Sortear** para não duplicar o resultado quando clicado mais de uma vez
+- [x] Corrigir o botão **Sortear** para não duplicar o resultado quando clicado mais de uma vez
 - [ ] Tornar o layout **responsivo** (celulares e tablets) com media queries
 - [ ] Trocar `onclick` no HTML por `addEventListener` no JavaScript
 - [ ] Permitir **remover** um amigo da lista individualmente
