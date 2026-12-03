@@ -10,6 +10,11 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Projeto-Acad%C3%AAmico-blue?style=for-the-badge" alt="Projeto acadêmico">
 </p>
+---
+
+<p align="center">
+  <a href="https://lucasamaral141196.github.io/jogo-do-amigo-secreto/">🔗 <b>Acesse o projeto online</b></a>
+</p>
 
 ---
 
