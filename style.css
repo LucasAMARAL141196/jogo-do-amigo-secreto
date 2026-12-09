@@ -204,3 +204,72 @@ body {
   background-color: #fff;
   color: #1875e8;
 }
+
+/* Responsivo */
+@media screen and (max-width: 1100px) {
+    .page__image {
+        display: none;
+    }
+
+    .background__detail {
+        display: none;
+    }
+
+    .content {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 92%;
+        height: auto;
+        margin: 2rem auto;
+    }
+
+    .content__main {
+        gap: 40px;
+        padding: 40px 24px;
+    }
+
+    .content__corner-rectangle {
+        width: 60%;
+        max-width: 511px;
+    }
+
+    .section__title {
+        font-size: 48px;
+        margin-bottom: 40px;
+    }
+
+    .form__input,
+    .friends__container {
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .form__label,
+    .form__link {
+        font-size: 20px;
+    }
+
+    .form__buttons {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .button {
+        flex: 1 1 140px;
+        width: auto;
+        font-size: 20px;
+    }
+
+    .section--results {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 32px;
+    }
+
+    .prizeDraw__container {
+        height: auto;
+        min-height: 120px;
+    }
+}
